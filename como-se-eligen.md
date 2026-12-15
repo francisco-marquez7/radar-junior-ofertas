@@ -17,4 +17,4 @@ Cada oferta enlaza a su web original, y la inscripción se hace allí. No se cop
 
 ## Proponer una oferta
 
-Si conoces una oferta que encaje, envíala a [CONTACTO] con el enlace a la web original.
+Si conoces una oferta que encaje, envíala a linkedin.com/in/francisco-marquez-dev con el enlace a la web original.
